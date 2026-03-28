@@ -1,0 +1,571 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Martha Braun",
+      "email": "joany.klein26@gmail.com",
+      "role": "Forward Mobility Facilitator",
+      "groupId": null,
+      "status": "active",
+      "createdAt": "2022-03-02T19:20:50.884Z"
+    },
+    {
+      "id": "2",
+      "name": "Salvatore Bogan MD",
+      "email": "stone_runte@hotmail.com",
+      "role": "Chief Creative Executive",
+      "groupId": "5",
+      "status": "active",
+      "createdAt": "2022-02-28T02:29:08.801Z"
+    },
+    {
+      "id": "3",
+      "name": "Bethany Greenholt",
+      "email": "blake21@gmail.com",
+      "role": "Regional Optimization Supervisor",
+      "groupId": "3",
+      "status": "active",
+      "createdAt": "2022-06-07T15:20:55.103Z"
+    },
+    {
+      "id": "4",
+      "name": "Liliana Renner",
+      "email": "misael.zulauf77@yahoo.com",
+      "role": "Legacy Brand Administrator",
+      "groupId": "5",
+      "status": "active",
+      "createdAt": "2023-03-19T22:06:35.950Z"
+    },
+    {
+      "id": "5",
+      "name": "Randall Morar",
+      "email": "athena50@gmail.com",
+      "role": "Regional Response Producer",
+      "groupId": "3",
+      "status": "inactive",
+      "createdAt": "2022-05-17T07:47:31.811Z"
+    },
+    {
+      "id": "6",
+      "name": "Audreanne Oberbrunner DDS",
+      "email": "elijah.reichert@yahoo.com",
+      "role": "International Directives Strategist",
+      "groupId": "3",
+      "status": "active",
+      "createdAt": "2023-07-12T03:14:44.673Z"
+    },
+    {
+      "id": "7",
+      "name": "Janiya Ortiz",
+      "email": "mathew_nikolaus32@yahoo.com",
+      "role": "Chief Branding Consultant",
+      "groupId": "5",
+      "status": "active",
+      "createdAt": "2022-01-01T17:26:28.086Z"
+    },
+    {
+      "id": "8",
+      "name": "Alaina Funk",
+      "email": "gonzalo.kilback@hotmail.com",
+      "role": "Lead Web Consultant",
+      "groupId": "3",
+      "status": "active",
+      "createdAt": "2022-07-15T15:21:47.501Z"
+    },
+    {
+      "id": "9",
+      "name": "Jude Ondricka",
+      "email": "nelle47@hotmail.com",
+      "role": "Investor Paradigm Strategist",
+      "groupId": "4",
+      "status": "active",
+      "createdAt": "2022-04-21T06:55:44.096Z"
+    },
+    {
+      "id": "10",
+      "name": "Tina Armstrong",
+      "email": "twila66@gmail.com",
+      "role": "Senior Research Supervisor",
+      "groupId": "2",
+      "status": "active",
+      "createdAt": "2023-12-29T21:00:27.181Z"
+    },
+    {
+      "id": "11",
+      "name": "Billy Goldner",
+      "email": "geneva_toy@hotmail.com",
+      "role": "National Program Planner",
+      "groupId": "4",
+      "status": "active",
+      "createdAt": "2024-10-01T14:20:28.278Z"
+    },
+    {
+      "id": "12",
+      "name": "Cary Hirthe",
+      "email": "rickey67@yahoo.com",
+      "role": "Direct Research Manager",
+      "groupId": null,
+      "status": "inactive",
+      "createdAt": "2024-07-29T03:06:42.888Z"
+    },
+    {
+      "id": "13",
+      "name": "Finn Sipes",
+      "email": "arno_gorczany@gmail.com",
+      "role": "Corporate Intranet Facilitator",
+      "groupId": "4",
+      "status": "inactive",
+      "createdAt": "2024-07-19T17:39:41.858Z"
+    },
+    {
+      "id": "14",
+      "name": "Lemuel Toy",
+      "email": "paolo.collins54@yahoo.com",
+      "role": "Legacy Communications Director",
+      "groupId": "3",
+      "status": "active",
+      "createdAt": "2022-01-13T20:49:26.167Z"
+    },
+    {
+      "id": "15",
+      "name": "Tami Gibson",
+      "email": "enrique.funk@hotmail.com",
+      "role": "Human Tactics Analyst",
+      "groupId": "2",
+      "status": "inactive",
+      "createdAt": "2024-07-14T22:12:50.675Z"
+    },
+    {
+      "id": "16",
+      "name": "Kaelyn Torphy",
+      "email": "joey_schamberger67@gmail.com",
+      "role": "Forward Marketing Agent",
+      "groupId": null,
+      "status": "active",
+      "createdAt": "2022-09-19T20:17:27.429Z"
+    },
+    {
+      "id": "17",
+      "name": "Fiona Dickens V",
+      "email": "maria91@hotmail.com",
+      "role": "Regional Intranet Planner",
+      "groupId": "1",
+      "status": "inactive",
+      "createdAt": "2024-10-13T03:26:14.863Z"
+    },
+    {
+      "id": "18",
+      "name": "Miss Sherri Mertz PhD",
+      "email": "albert_ryan97@hotmail.com",
+      "role": "Global Operations Planner",
+      "groupId": "5",
+      "status": "active",
+      "createdAt": "2022-11-03T12:41:38.937Z"
+    },
+    {
+      "id": "19",
+      "name": "Tonya Kulas",
+      "email": "margarita.hintz52@yahoo.com",
+      "role": "Corporate Creative Administrator",
+      "groupId": "1",
+      "status": "inactive",
+      "createdAt": "2024-03-05T09:36:20.774Z"
+    },
+    {
+      "id": "20",
+      "name": "Weldon Beatty",
+      "email": "felicity_kihn79@yahoo.com",
+      "role": "Investor Operations Assistant",
+      "groupId": "4",
+      "status": "inactive",
+      "createdAt": "2023-06-09T16:08:41.035Z"
+    },
+    {
+      "id": "21",
+      "name": "Jarrell Marvin",
+      "email": "keeley_champlin@gmail.com",
+      "role": "Senior Markets Executive",
+      "groupId": "5",
+      "status": "active",
+      "createdAt": "2022-04-08T10:25:18.958Z"
+    },
+    {
+      "id": "22",
+      "name": "Geovanni Dietrich",
+      "email": "jeremy.wilkinson@yahoo.com",
+      "role": "Forward Division Representative",
+      "groupId": null,
+      "status": "active",
+      "createdAt": "2024-11-16T07:17:59.668Z"
+    },
+    {
+      "id": "23",
+      "name": "Sonya Gutkowski",
+      "email": "selina.gusikowski0@gmail.com",
+      "role": "Global Accountability Designer",
+      "groupId": null,
+      "status": "active",
+      "createdAt": "2024-10-31T16:51:54.656Z"
+    },
+    {
+      "id": "24",
+      "name": "Marcus Miller Jr.",
+      "email": "louis_luettgen@yahoo.com",
+      "role": "Legacy Division Director",
+      "groupId": null,
+      "status": "active",
+      "createdAt": "2023-07-02T01:26:52.343Z"
+    },
+    {
+      "id": "25",
+      "name": "Beatrice O'Kon",
+      "email": "tessie29@gmail.com",
+      "role": "Chief Data Strategist",
+      "groupId": "1",
+      "status": "active",
+      "createdAt": "2024-10-16T06:19:44.981Z"
+    },
+    {
+      "id": "26",
+      "name": "Elbert Bergnaum-Farrell",
+      "email": "greyson_tremblay@hotmail.com",
+      "role": "Human Program Analyst",
+      "groupId": "5",
+      "status": "active",
+      "createdAt": "2023-04-16T00:44:05.968Z"
+    },
+    {
+      "id": "27",
+      "name": "Genevieve Rolfson",
+      "email": "marianne.west@gmail.com",
+      "role": "Direct Tactics Supervisor",
+      "groupId": "5",
+      "status": "inactive",
+      "createdAt": "2022-03-15T18:23:57.635Z"
+    },
+    {
+      "id": "28",
+      "name": "Magali Bayer",
+      "email": "lula71@hotmail.com",
+      "role": "Senior Accounts Consultant",
+      "groupId": "2",
+      "status": "active",
+      "createdAt": "2022-12-07T02:31:22.826Z"
+    },
+    {
+      "id": "29",
+      "name": "Alison Stehr",
+      "email": "eloise_oconnell91@yahoo.com",
+      "role": "Regional Metrics Architect",
+      "groupId": "2",
+      "status": "active",
+      "createdAt": "2023-04-20T15:44:51.164Z"
+    },
+    {
+      "id": "30",
+      "name": "Rita Grimes",
+      "email": "alfreda_treutel@hotmail.com",
+      "role": "Central Functionality Executive",
+      "groupId": "5",
+      "status": "active",
+      "createdAt": "2022-01-01T19:31:25.154Z"
+    },
+    {
+      "id": "31",
+      "name": "Haleigh Murphy PhD",
+      "email": "margaretta.brakus65@hotmail.com",
+      "role": "Forward Operations Representative",
+      "groupId": "4",
+      "status": "active",
+      "createdAt": "2023-10-12T09:45:47.703Z"
+    },
+    {
+      "id": "32",
+      "name": "Dr. Joana Bergstrom",
+      "email": "walter13@gmail.com",
+      "role": "Lead Optimization Agent",
+      "groupId": "3",
+      "status": "inactive",
+      "createdAt": "2023-12-10T10:16:47.441Z"
+    },
+    {
+      "id": "33",
+      "name": "Jarod Wehner",
+      "email": "ronald61@hotmail.com",
+      "role": "National Paradigm Director",
+      "groupId": null,
+      "status": "active",
+      "createdAt": "2024-12-25T19:57:25.933Z"
+    },
+    {
+      "id": "34",
+      "name": "Diane Greenholt",
+      "email": "april.langosh28@hotmail.com",
+      "role": "Direct Applications Assistant",
+      "groupId": "1",
+      "status": "active",
+      "createdAt": "2023-04-27T12:47:10.138Z"
+    },
+    {
+      "id": "35",
+      "name": "Willis Dickinson",
+      "email": "eric1@hotmail.com",
+      "role": "Chief Brand Specialist",
+      "groupId": null,
+      "status": "active",
+      "createdAt": "2024-07-14T02:17:44.896Z"
+    },
+    {
+      "id": "36",
+      "name": "Gail O'Hara",
+      "email": "ariane83@gmail.com",
+      "role": "Internal Accountability Director",
+      "groupId": "4",
+      "status": "active",
+      "createdAt": "2024-07-19T02:31:09.265Z"
+    },
+    {
+      "id": "37",
+      "name": "Barry Maggio",
+      "email": "hazle20@yahoo.com",
+      "role": "District Brand Administrator",
+      "groupId": "1",
+      "status": "active",
+      "createdAt": "2023-11-19T13:16:04.929Z"
+    },
+    {
+      "id": "38",
+      "name": "Lilla Volkman",
+      "email": "mertie35@gmail.com",
+      "role": "Legacy Security Coordinator",
+      "groupId": "1",
+      "status": "active",
+      "createdAt": "2022-12-21T15:52:41.044Z"
+    },
+    {
+      "id": "39",
+      "name": "Haley McClure",
+      "email": "kerry36@hotmail.com",
+      "role": "National Response Officer",
+      "groupId": "1",
+      "status": "active",
+      "createdAt": "2024-06-14T17:34:12.060Z"
+    },
+    {
+      "id": "40",
+      "name": "Gregory Swaniawski PhD",
+      "email": "walton.schneider@yahoo.com",
+      "role": "Dynamic Accountability Associate",
+      "groupId": "5",
+      "status": "active",
+      "createdAt": "2023-06-10T12:33:08.534Z"
+    },
+    {
+      "id": "41",
+      "name": "Freddie Hackett",
+      "email": "andre_oconner@hotmail.com",
+      "role": "District Accounts Assistant",
+      "groupId": null,
+      "status": "active",
+      "createdAt": "2023-09-18T12:23:33.911Z"
+    },
+    {
+      "id": "42",
+      "name": "Hazel Stroman",
+      "email": "brielle.kovacek@gmail.com",
+      "role": "Senior Brand Officer",
+      "groupId": null,
+      "status": "active",
+      "createdAt": "2024-12-12T11:14:06.147Z"
+    },
+    {
+      "id": "43",
+      "name": "Mrs. Marlee Stracke",
+      "email": "derrick_gerhold@yahoo.com",
+      "role": "Product Paradigm Agent",
+      "groupId": "1",
+      "status": "active",
+      "createdAt": "2022-09-26T17:10:54.741Z"
+    },
+    {
+      "id": "44",
+      "name": "Sigrid Klein-Heller",
+      "email": "gerson.ratke@hotmail.com",
+      "role": "Senior Factors Director",
+      "groupId": "1",
+      "status": "active",
+      "createdAt": "2022-12-29T00:27:12.375Z"
+    },
+    {
+      "id": "45",
+      "name": "Dovie Hyatt-DuBuque",
+      "email": "jerry_borer@gmail.com",
+      "role": "Legacy Tactics Developer",
+      "groupId": "1",
+      "status": "active",
+      "createdAt": "2022-02-06T01:09:25.579Z"
+    },
+    {
+      "id": "46",
+      "name": "Mr. Ardith Roberts",
+      "email": "ewald_dicki@yahoo.com",
+      "role": "Regional Intranet Planner",
+      "groupId": "5",
+      "status": "active",
+      "createdAt": "2024-03-23T14:03:24.276Z"
+    },
+    {
+      "id": "47",
+      "name": "Arlene Heathcote-Johns",
+      "email": "antonietta_schmeler28@hotmail.com",
+      "role": "Forward Factors Producer",
+      "groupId": "4",
+      "status": "active",
+      "createdAt": "2022-12-02T21:47:21.845Z"
+    },
+    {
+      "id": "48",
+      "name": "Mr. Kirk Terry",
+      "email": "jerome_west@yahoo.com",
+      "role": "Customer Division Manager",
+      "groupId": "4",
+      "status": "inactive",
+      "createdAt": "2023-07-02T11:16:51.664Z"
+    },
+    {
+      "id": "49",
+      "name": "Mr. Cole Goodwin",
+      "email": "pearl_welch61@hotmail.com",
+      "role": "Principal Assurance Producer",
+      "groupId": "4",
+      "status": "active",
+      "createdAt": "2022-12-03T06:11:20.383Z"
+    },
+    {
+      "id": "50",
+      "name": "Sophie D'Amore",
+      "email": "emelie.ferry55@hotmail.com",
+      "role": "Global Creative Consultant",
+      "groupId": null,
+      "status": "active",
+      "createdAt": "2023-02-11T21:04:01.341Z"
+    },
+    {
+      "id": "51",
+      "name": "Raegan Ziemann",
+      "email": "delores21@yahoo.com",
+      "role": "Customer Web Strategist",
+      "groupId": "4",
+      "status": "inactive",
+      "createdAt": "2023-08-15T00:54:33.263Z"
+    },
+    {
+      "id": "52",
+      "name": "Franz Wiza",
+      "email": "camren_hayes@hotmail.com",
+      "role": "Senior Integration Producer",
+      "groupId": "5",
+      "status": "active",
+      "createdAt": "2022-12-03T12:35:02.830Z"
+    },
+    {
+      "id": "53",
+      "name": "Frederick Cronin",
+      "email": "amanda.goldner@yahoo.com",
+      "role": "Dynamic Operations Manager",
+      "groupId": "3",
+      "status": "active",
+      "createdAt": "2023-07-07T12:17:13.579Z"
+    },
+    {
+      "id": "54",
+      "name": "Lorenzo Johns",
+      "email": "donald.langworth@hotmail.com",
+      "role": "Customer Optimization Representative",
+      "groupId": "1",
+      "status": "inactive",
+      "createdAt": "2023-08-16T11:42:57.314Z"
+    },
+    {
+      "id": "55",
+      "name": "Antonetta Walter",
+      "email": "godfrey.wilkinson@hotmail.com",
+      "role": "Chief Group Supervisor",
+      "groupId": "1",
+      "status": "active",
+      "createdAt": "2022-08-29T12:33:25.115Z"
+    },
+    {
+      "id": "56",
+      "name": "Joan Kuphal",
+      "email": "madonna50@yahoo.com",
+      "role": "Direct Research Producer",
+      "groupId": "5",
+      "status": "inactive",
+      "createdAt": "2022-01-02T08:11:14.277Z"
+    },
+    {
+      "id": "57",
+      "name": "Mr. Luke Parisian",
+      "email": "kathleen_hills@hotmail.com",
+      "role": "Direct Division Orchestrator",
+      "groupId": null,
+      "status": "active",
+      "createdAt": "2023-12-11T19:57:15.477Z"
+    },
+    {
+      "id": "58",
+      "name": "Morris Hansen",
+      "email": "kristine71@hotmail.com",
+      "role": "Principal Factors Coordinator",
+      "groupId": "4",
+      "status": "active",
+      "createdAt": "2023-10-09T04:50:31.433Z"
+    },
+    {
+      "id": "59",
+      "name": "Bruce Mraz",
+      "email": "karl.rolfson89@hotmail.com",
+      "role": "Global Quality Producer",
+      "groupId": "5",
+      "status": "active",
+      "createdAt": "2022-12-10T20:57:50.396Z"
+    },
+    {
+      "id": "60",
+      "name": "William Hagenes",
+      "email": "sigmund95@gmail.com",
+      "role": "Corporate Metrics Producer",
+      "groupId": "3",
+      "status": "active",
+      "createdAt": "2023-10-10T19:51:22.931Z"
+    }
+  ],
+  "groups": [
+    {
+      "id": "1",
+      "name": "Руководство",
+      "color": "blue"
+    },
+    {
+      "id": "2",
+      "name": "Бухгалтерия",
+      "color": "green"
+    },
+    {
+      "id": "3",
+      "name": "Отдел кадров",
+      "color": "purple"
+    },
+    {
+      "id": "4",
+      "name": "Разработка",
+      "color": "orange"
+    },
+    {
+      "id": "5",
+      "name": "Маркетинг",
+      "color": "pink"
+    }
+  ]
+}
