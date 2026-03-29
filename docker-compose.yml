@@ -1,0 +1,16 @@
+services:
+  frontend:
+    build: .
+    ports:
+      - "80:80"
+    depends_on:
+      - server
+
+  server:
+    image: node:20-alpine
+    working_dir: /app
+    command: npx json-server --watch db.json --port 3001 --host 0.0.0.0
+    ports:
+      - "3001:3001"
+    volumes:
+      - ./server:/app

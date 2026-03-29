@@ -1,73 +1,92 @@
-# React + TypeScript + Vite
+# Kaspersky Management App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Приложение для управления сотрудниками и отделами компании.
 
-Currently, two official plugins are available:
+## Запуск
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Локально
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+1. Установи зависимости:
+```bash
+   npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+2. Сгенерируй тестовые данные:
+```bash
+   npm run seed
 ```
+
+3. Запусти json-server и frontend в двух терминалах:
+```bash
+   npm run server   # http://localhost:3001
+   npm run dev      # http://localhost:5173
+```
+
+### Docker
+```bash
+docker-compose up --build
+# http://localhost
+```
+
+### Тесты
+```bash
+npm run test
+```
+
+---
+
+## Бизнес-логика
+
+Приложение решает задачу управления персоналом компании.
+
+**Пользователи** — основная сущность. Каждый пользователь имеет имя, email, должность, статус (активен / неактивен) и может принадлежать отделу или не принадлежать ни одному.
+
+**Группы (отделы)** — Руководство, Бухгалтерия, Отдел кадров, Разработка, Маркетинг. Пользователь может быть без группы.
+
+**Страницы:**
+- `/` — приветствие с навигацией
+- `/users` — таблица сотрудников с поиском, сортировкой, пагинацией, добавлением и удалением
+- `/groups` — обзор отделов: карточки с участниками и статистикой
+
+---
+
+## Проектирование UI вручную vs с помощью LLM
+
+### Страница пользователей (вручную)
+
+Ручная разработка потребовала явного проектирования каждого решения:
+выбора структуры данных для сортировки, стратегии debounce для поиска,
+разбиения логики на хуки (`useUsersTable`, `useDebounce`), мемоизации
+компонентов и колбэков для производительности.
+
+Плюсы: полный контроль над архитектурой, предсказуемость, легко покрыть тестами.
+Минусы: больше времени на рутинные решения (пагинация, иконки сортировки, структура диалога).
+
+### Страница групп (LLM)
+
+Claude сгенерировал рабочий компонент по одному промпту примерно за 30 секунд.
+Результат потребовал минимальных правок — в основном выравнивание типов
+под существующие интерфейсы проекта.
+
+Плюсы: скорость, компонент сразу выглядел визуально завершённым.
+Минусы: без чёткого промпта результат непредсказуем; сложнее контролировать
+архитектурные решения внутри компонента; тестировать LLM-код сложнее
+если он написан без учёта тестируемости.
+
+### Вывод
+
+LLM эффективен для быстрого старта и визуальных компонентов с понятной структурой.
+Для критичной бизнес-логики, производительности и тестируемости —
+ручная разработка с осознанными архитектурными решениями предпочтительнее.
+Оптимальный подход: LLM для скаффолдинга и UI, ручная доработка для логики.
+
+---
+
+## Стек
+
+- Vite + React 18 + TypeScript
+- Tailwind CSS v3 + shadcn/ui
+- Zustand
+- json-server + Faker.js
+- Vitest + React Testing Library
+- Docker + nginx
